@@ -1,0 +1,1 @@
+{"name":"magpie-orca-rules","version":"0.1.0","type":"module","main":"./index.js","magpie":{"name":"Orca Bot 公共指令","agent":"./agent.js"},"description":"Manage Orca bot instructions from Magpie Library","files":["agent.js","index.js","sync.js"],"scripts":{"test":"node --test"},"license":"UNLICENSED"}
